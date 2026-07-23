@@ -292,7 +292,7 @@ public:
 
     void NormalizeLayers() {
         const int nLayers = (int)layers.size();
-        for (int i = nLayers - 1; i > 0; --i) {
+        for (int i = 0; i < nLayers - 1; ++i) {
             layers[i].NormalizeLayer();
         }
     }
